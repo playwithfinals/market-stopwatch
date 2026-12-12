@@ -1,0 +1,21 @@
+{
+  "last_refresh_utc": "2026-12-12T18:02:48+00:00",
+  "calendar": "ok-with-warnings",
+  "calendar_promoted": [],
+  "calendar_warnings": [
+    "CPI 2026-12-10: release page not readable yet (403 Client Error: Forbidden for url: https://www.bls.gov/news.release/archives/cpi_12102026.htm); will retry",
+    "CPI: schedule page unreadable (403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/cpi.htm); kept old schedule",
+    "EmploymentSituation: schedule page unreadable (403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/empsit.htm); kept old schedule"
+  ],
+  "newest_release_in_table": "2026-12-04",
+  "collect": {
+    "days_done": 131,
+    "days_skipped": 0,
+    "days_missing": 0,
+    "days_failed": 0,
+    "summaries": 131,
+    "empty_windows": 0,
+    "days_left": 0
+  },
+  "events_used": 45
+}
