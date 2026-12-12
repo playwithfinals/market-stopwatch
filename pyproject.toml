@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-stopwatch"
+version = "0.1.0"
+description = "Market Stopwatch: how many milliseconds does Bitcoin take to react to scheduled US data releases?"
+readme = "README.md"
+authors = [{ name = "Bhavishya Srivastava" }]
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = ["numpy", "pandas", "requests", "matplotlib", "tzdata"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stopwatch = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::FutureWarning"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["SIM115"]
