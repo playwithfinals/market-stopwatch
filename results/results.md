@@ -33,6 +33,6 @@ _The table counts trades. Volume and price move are in the charts and `results.j
 ![fig_stopwatch.png](fig_stopwatch.png)
 *How many times busier than normal, as time passes after the news (red). The grey dashed line is the same check before the news; it should stay near 1x.*
 
-_Last refresh: 2026-12-15T07:01:24+00:00 UTC. Newest release in the table: 2026-12-04. Calendar update: ok-with-warnings (CPI 2026-12-10: release page not readable yet (403 Client Error: Forbidden for url: https://www.bls.gov/news.r; CPI: schedule page unreadable (403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/). Days still to download: 0._
+_Last refresh: 2026-12-16T04:31:17+00:00 UTC. Newest release in the table: 2026-12-04. Calendar update: ok-with-warnings (CPI 2026-12-10: release page not readable yet (403 Client Error: Forbidden for url: https://www.bls.gov/news.r; CPI: schedule page unreadable (403 Client Error: Forbidden for url: https://www.bls.gov/schedule/news_release/). Days still to download: 0._
 
 _Contains data from Binance Vision (data.binance.vision), shared under CC BY-NC-SA 4.0. Not endorsed by Binance._
